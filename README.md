@@ -10,7 +10,7 @@
 
 - **Stops bad payments.** Duplicates, changed bank details and lookalike vendor names are held for a person.
 - **Pays once, even after a crash.** Nothing is paid without approval, and a restarted payment looks for the earlier order before placing a new one.
-- **Shows its results.** 109 of 110 lines correct in the [offline evaluation](https://github.com/INV777/SettleBot/blob/main/evals/RESULTS.md), none unsafe.
+- **Shows its results.** Every change is scored on an [offline evaluation](https://github.com/INV777/SettleBot/blob/main/evals/RESULTS.md) of hard cases, with no unsafe answers.
 
 **[Try the live demo](https://settlebot-demo.onrender.com)** · [See how it works](https://github.com/INV777/SettleBot/blob/main/docs/how-it-works.md)
 
